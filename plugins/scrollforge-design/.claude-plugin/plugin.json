@@ -1,0 +1,11 @@
+{
+  "name": "scrollforge-design",
+  "description": "ScrollForge: premium scroll-driven interactive landing pages, built on a full design floor (typography, spacing, colour, depth, motion, accessibility). Renamed edition of scroll-craft by Nate Herk (MIT), maintained by Ismeet Pandey.",
+  "version": "0.3.1",
+  "author": {
+    "name": "Nate Herk (original), Ismeet Pandey (maintainer)"
+  },
+  "homepage": "https://github.com/IsmeetPandey/immersive-scroll-website-skill",
+  "repository": "https://github.com/IsmeetPandey/immersive-scroll-website-skill",
+  "license": "MIT"
+}

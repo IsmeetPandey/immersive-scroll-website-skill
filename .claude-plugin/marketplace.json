@@ -1,0 +1,20 @@
+{
+  "name": "scrollforge",
+  "description": "ScrollForge design skills, maintained by Ismeet Pandey.",
+  "owner": {
+    "name": "Ismeet Pandey",
+    "url": "https://github.com/IsmeetPandey"
+  },
+  "plugins": [
+    {
+      "name": "scrollforge-design",
+      "source": "./plugins/scrollforge-design",
+      "description": "scrollforge: build a premium, scroll-driven interactive landing page. Renamed edition of scroll-craft by Nate Herk (MIT).",
+      "version": "0.3.1",
+      "author": {
+        "name": "Nate Herk (original), Ismeet Pandey (maintainer)"
+      },
+      "license": "MIT"
+    }
+  ]
+}
